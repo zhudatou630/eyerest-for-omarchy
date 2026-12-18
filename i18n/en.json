@@ -1,0 +1,17 @@
+{
+  "remaining": { "one": "Break in %1 minute", "other": "Break in %1 minutes" },
+  "paused": { "one": "Paused for %1 minute", "other": "Paused for %1 minutes" },
+  "next": "Next break in",
+  "pausedTitle": "Paused for",
+  "interval": "Interval",
+  "duration": "Duration",
+  "minutes": "%1 min",
+  "seconds": "%1 sec",
+  "start": "Rest now",
+  "pause": "Pause 30m",
+  "reset": "Reset",
+  "resume": "Resume",
+  "lookAway": "Look into the distance",
+  "skip": "Esc  ·  Skip",
+  "later": "Space  ·  Later (2 min)"
+}

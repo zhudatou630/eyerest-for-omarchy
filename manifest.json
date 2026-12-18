@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "eyerest",
+  "name": "EyeRest for Omarchy",
+  "version": "1.0.0",
+  "description": "Quiet, configurable eye breaks across all displays.",
+  "kinds": ["service", "bar-widget"],
+  "entryPoints": { "service": "Service.qml", "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "EyeRest",
+    "description": "Rest your eyes",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "remaining": { "other": "%1 分钟后休息" },
+  "paused": { "other": "暂停剩余 %1 分钟" },
+  "next": "下次休息",
+  "pausedTitle": "暂停剩余",
+  "interval": "提醒间隔",
+  "duration": "休息时长",
+  "minutes": "%1 分钟",
+  "seconds": "%1 秒",
+  "start": "立即休息",
+  "pause": "暂停 30 分钟",
+  "reset": "重新计时",
+  "resume": "恢复提醒",
+  "lookAway": "看向远处，让眼睛休息一下",
+  "skip": "Esc  ·  跳过",
+  "later": "Space  ·  推迟 2 分钟"
+}
